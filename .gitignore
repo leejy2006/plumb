@@ -1,0 +1,16 @@
+# 生成的报告与临时文件
+plumb_report.md
+verify_report.md
+
+# 注意：examples/*.egopack 是故意提交的（约 430 KB），
+# 保证 clone 后立刻能跑通，不需要先装 ffmpeg 生成。
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统
+.DS_Store
+Thumbs.db

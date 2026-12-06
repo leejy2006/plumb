@@ -1,0 +1,21 @@
+{
+  "session_id": "S20261217120000AB12CD",
+  "started_at": "2026-12-17T12:00:00+08:00",
+  "device_sn": "SAMPLE-SN-0001",
+  "fps": 30,
+  "channels": [
+    "cam0",
+    "cam1",
+    "cam2",
+    "cam3"
+  ],
+  "channel_names": [
+    "front_left",
+    "front_right",
+    "back_left",
+    "back_right"
+  ],
+  "depth_available": true,
+  "hand_available": true,
+  "sdk_version": "0.0.0-sample"
+}

@@ -1,0 +1,38 @@
+# sample calibration
+cameras:
+  cam0:
+    name: front_left
+    fx: 96.0
+    fy: 96.0
+    cx: 80.0
+    cy: 60.0
+    width: 160
+    height: 120
+    distortion: [0.0, 0.0, 0.0, 0.0, 0.0]
+  cam1:
+    name: front_right
+    fx: 96.0
+    fy: 96.0
+    cx: 80.0
+    cy: 60.0
+    width: 160
+    height: 120
+    distortion: [0.0, 0.0, 0.0, 0.0, 0.0]
+  cam2:
+    name: back_left
+    fx: 96.0
+    fy: 96.0
+    cx: 80.0
+    cy: 60.0
+    width: 160
+    height: 120
+    distortion: [0.0, 0.0, 0.0, 0.0, 0.0]
+  cam3:
+    name: back_right
+    fx: 96.0
+    fy: 96.0
+    cx: 80.0
+    cy: 60.0
+    width: 160
+    height: 120
+    distortion: [0.0, 0.0, 0.0, 0.0, 0.0]

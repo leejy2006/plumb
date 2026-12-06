@@ -1,0 +1,4 @@
+# 关键：禁用所有换行符转换。
+# examples/*.egopack 里的 manifest.json 存的是逐文件 SHA-256，
+# 一旦换行符被改写（LF→CRLF），校验必然失败，用户 clone 下来第 13 项就报错。
+* -text
